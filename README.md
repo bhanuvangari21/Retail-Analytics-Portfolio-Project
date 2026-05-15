@@ -1,2 +1,10 @@
 # Retail-Analytics-Portfolio-Project
-Analyzed online retail sales data using SQL and Power BI to uncover revenue trends, top-selling products, customer insights, and country-wise performance through interactive dashboards.
+## Power BI Dashboard
+
+![Dashboard Preview](dashboard_preview.png)
+
+### Dashboard Insights
+- Analyzed monthly revenue trends
+- Identified top-selling products
+- Compared revenue across countries
+- Built KPI cards for revenue, customers, and orders
