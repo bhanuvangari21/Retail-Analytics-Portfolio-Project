@@ -1,4 +1,9 @@
 # Retail-Analytics-Portfolio-Project
+
+## Project Overview
+
+This project analyzes online retail sales data using Power BI to identify revenue trends, top-performing products, customer metrics, and country-wise sales performance through an interactive dashboard.
+
 ## Power BI Dashboard
 
 ![Dashboard Preview](dashboard_preview.png)
